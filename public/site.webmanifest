@@ -1,0 +1,14 @@
+{
+  "name": "Zaheer Ahmed — AI & Full-Stack Developer",
+  "short_name": "Zaheer Ahmed",
+  "icons": [
+    {
+      "src": "/Assets/zaheer.jpeg",
+      "sizes": "463x463",
+      "type": "image/jpeg"
+    }
+  ],
+  "theme_color": "#2563eb",
+  "background_color": "#ffffff",
+  "display": "standalone"
+}

@@ -24,7 +24,7 @@ export function Contact() {
         <div className="mb-12">
           <h1 className="text-3xl sm:text-4xl font-bold text-gray-900 mb-4">Get in Touch</h1>
           <p className="text-base sm:text-lg text-gray-600">
-            I'm open to discussing opportunities in web development, cybersecurity, internships, or collaboration on security-focused projects.
+            I'm open to discussing opportunities in AI / LLM development, workflow automation, full-stack web engineering and relevant internships.
           </p>
         </div>
 
@@ -159,7 +159,7 @@ export function Contact() {
             <div className="bg-white border border-gray-200 rounded-lg p-5">
               <p className="text-base font-medium text-gray-900 mb-2">Preferred Work</p>
               <p className="text-sm text-gray-600">
-                Remote or Hybrid positions in web development, cybersecurity analysis, or security-focused software development.
+                Remote or hybrid roles in AI / GenAI, LLM application development, workflow automation or full-stack web engineering.
               </p>
             </div>
           </div>

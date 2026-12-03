@@ -8,119 +8,136 @@ const projects = [
   {
     id: 1,
     num: "01",
-    title: "Digital Prayer Timetable",
+    title: "AI Spam Detector",
     status: "Live",
-    problem:
-      "Mosques and communities need a clear way to display daily prayer schedules digitally without expensive dedicated hardware.",
-    solution:
-      "A browser-based timetable with a live clock — deployable on any screen without dedicated hardware.",
-    techStack: ["HTML", "CSS", "JavaScript", "Tailwind CSS", "Netlify"],
-    liveUrl: "https://digitalprayerclock.netlify.app/",
-    githubUrl: "https://github.com/ZaheerAhmed04/Digital--Prayer-Timetable",
+    problem: "Unsolicited and fraudulent messages reduce user trust and can expose people to malicious content.",
+    solution: "A Python machine-learning classifier using TF-IDF features and Naive Bayes across the complete preprocessing, training and evaluation pipeline.",
+    techStack: ["Python", "Scikit-learn", "Pandas", "NumPy", "TF-IDF"],
   },
   {
     id: 2,
     num: "02",
-    title: "File Encrypter & Decrypter",
+    title: "BGSBU University Website",
     status: "Live",
-    problem:
-      "Users sharing sensitive files over insecure channels lack a simple tool to encrypt them without complex software.",
-    solution:
-      "A client-side AES encryption app that secures files entirely in the browser before sharing.",
-    techStack: ["React", "Web Crypto API", "Tailwind CSS", "JavaScript", "Netlify"],
-    liveUrl: "https://fileencrypter.netlify.app/",
-    githubUrl: "https://github.com/ZaheerAhmed04/CyberDriveX",
+    problem: "A large university needs a responsive, accessible and maintainable digital platform for thousands of students and faculty.",
+    solution: "Core team contribution to the official live platform, with responsive components, improved navigation structure and accessibility.",
+    techStack: ["HTML5", "CSS3", "JavaScript", "Responsive UI", "SDLC"],
+    liveUrl: "https://bgsbu.ac.in",
   },
   {
     id: 3,
     num: "03",
-    title: "Kanzul Irfan Digital Quran",
+    title: "Darul Uloom Zia-ul-Islam Website",
     status: "Live",
-    problem:
-      "Islamic texts and Tafsir commentaries are rarely available in portable, user-friendly digital formats.",
-    solution:
-      "A responsive platform digitising the Kanzul Irfan translation with intuitive multi-device navigation.",
-    techStack: ["HTML", "JavaScript", "Tailwind CSS", "CSS", "Netlify"],
-    liveUrl: "https://kanzul-irfan.netlify.app/",
-    githubUrl: "https://github.com/ZaheerAhmed04/Kanzul-Irfan/",
+    problem: "An institutional organisation required a polished, accessible and independently maintained web presence.",
+    solution: "Designed and deployed a responsive institutional website with domain integration, hosting, content management and cross-browser support.",
+    techStack: ["HTML5", "CSS3", "JavaScript", "Responsive Design", "Hosting"],
+    liveUrl: "https://darululoomziaulislam.in/",
   },
   {
     id: 4,
     num: "04",
-    title: "TaskMate — To-Do List",
+    title: "CyberDriveX",
     status: "Live",
-    problem:
-      "Users need to organise daily activities with prioritisation, deadlines, and reminders in one place.",
-    solution:
-      "A full-stack to-do app allowing users to create, update, delete, and categorise tasks securely.",
-    techStack: ["HTML", "CSS", "JavaScript", "Netlify"],
-    liveUrl: "https://taskmate-me.netlify.app/",
-    githubUrl: "https://github.com/ZaheerAhmed04/taskmate-me",
+    problem: "Cybersecurity concepts can be difficult to explore without interactive, approachable web utilities.",
+    solution: "A multi-page awareness platform with interactive utilities, clean UI and a responsive layout.",
+    techStack: ["JavaScript", "HTML5", "CSS3", "Netlify"],
+    liveUrl: "https://cyberdrivex.netlify.app/",
   },
   {
     id: 5,
     num: "05",
+    title: "Personal Portfolio Website",
+    status: "Live",
+    problem: "A professional profile needs fast, accessible and SEO-ready presentation for recruiters and collaborators.",
+    solution: "A React-based portfolio showcasing projects, skills, experience and contact options with responsive, accessible design.",
+    techStack: ["React.js", "TypeScript", "Vite", "Vercel", "SEO"],
+    githubUrl: "https://github.com/ZaheerAhmed04/zaheerahmed.ite",
+  },
+  {
+    id: 6,
+    num: "06",
     title: "Scientific Calculator Web App",
     status: "Completed",
-    problem:
-      "Online learners lack a simple browser-based scientific calculator without needing external software.",
-    solution:
-      "A responsive calculator supporting arithmetic, trigonometric, logarithmic, and advanced math functions.",
+    problem: "Learners need advanced calculator functions directly in the browser.",
+    solution: "A responsive calculator with advanced mathematical functions and keyboard support.",
     techStack: ["HTML", "CSS", "JavaScript"],
     liveUrl: "https://zaheerahmed04.github.io/Scientific-Calculator/",
     githubUrl: "https://github.com/zaheerahmed04/Scientific-Calculator",
   },
   {
-    id: 6,
-    num: "06",
-    title: "BGSBU Cleanliness Feedback",
-    status: "Completed",
-    problem:
-      "No centralised way for university students and staff to rate cleanliness across campus departments.",
-    solution:
-      "An interactive feedback page with waste categories and cleanliness ratings for departments and canteens.",
-    techStack: ["HTML", "CSS", "JavaScript"],
-    liveUrl: "https://zaheer-ahmed015.github.io/BGSBU-Cleanliness-Page/",
-    githubUrl: "https://github.com/zaheer-ahmed015/BGSBU-Cleanliness-Page",
-  },
-  {
     id: 7,
     num: "07",
-    title: "YesMandi Web Platform",
-    status: "Completed",
-    problem:
-      "School information and services often need a simple, accessible prototype before moving into a complete production website.",
-    solution:
-      "A static school website prototype built with HTML, CSS, and JavaScript to present institutional information in a clean web format.",
-    techStack: ["HTML", "CSS", "JavaScript"],
+    title: "Daily Dairy App",
+    status: "Live",
+    problem: "People need a simple, accessible place to record and review daily diary entries.",
+    solution: "A responsive web diary application for creating and managing personal daily notes.",
+    techStack: ["Web App", "Responsive UI", "JavaScript", "Netlify"],
+    liveUrl: "https://dailydairyapp.netlify.app/",
   },
   {
     id: 8,
     num: "08",
-    title: "Explore Poonch Website",
-    status: "Completed",
-    problem:
-      "Local culture and places in Poonch need a more accessible digital presence for visitors and learners.",
-    solution:
-      "A tourism-focused informative website showcasing Poonch's culture, places, and local identity through a simple web experience.",
-    techStack: ["HTML", "CSS", "JavaScript"],
+    title: "NxtMeds",
+    status: "In Progress",
+    problem: "Healthcare and medicine-related information needs a clear, organized digital interface.",
+    solution: "A work-in-progress web platform being developed for medicine discovery and management.",
+    techStack: ["React", "Web Development", "Vercel"],
+    liveUrl: "https://nxtmeds.vercel.app/",
   },
   {
     id: 9,
     num: "09",
-    title: "ZaheerAhmed | Portfolio",
-    status: "Planned",
-    problem:
-      "Many personal portfolios lack proper structure, responsiveness, and usability for recruiters and visitors.",
-    solution:
-      "A responsive portfolio showcasing projects, skills, and professional profile with a clean modern interface.",
-    techStack: ["HTML", "CSS", "JavaScript"],
-    liveUrl: "https://zaheerahmed04.github.io/Portfolio/",
-    githubUrl: "https://github.com/ZaheerAhmed04/Portfolio",
+    title: "Swipes2PDF",
+    status: "In Progress",
+    problem: "Users need a convenient browser-based workflow for converting or organizing swipeable content into PDF format.",
+    solution: "A work-in-progress Vercel web application focused on simplifying image-to-PDF workflows.",
+    techStack: ["Web App", "PDF Workflow", "Responsive UI", "Vercel"],
+    liveUrl: "https://swipes2pdf.vercel.app/",
+  },
+  {
+    id: 10,
+    num: "10",
+    title: "Snaplify",
+    status: "Live",
+    problem: "A streamlined web experience is needed for quickly presenting or sharing visual content.",
+    solution: "A responsive, live web application deployed on Vercel.",
+    techStack: ["Web App", "Frontend", "Responsive Design", "Vercel"],
+    liveUrl: "https://snaplify.vercel.app/",
+  },
+  {
+    id: 11,
+    num: "11",
+    title: "Digital Prayer Timetable",
+    status: "Live",
+    problem: "Communities need a clear digital way to display daily prayer schedules.",
+    solution: "A browser-based prayer timetable with a live clock, deployable on any screen.",
+    techStack: ["HTML", "CSS", "JavaScript", "Tailwind CSS", "Netlify"],
+    liveUrl: "https://digitalprayerclock.netlify.app/",
+  },
+  {
+    id: 12,
+    num: "12",
+    title: "TaskMate",
+    status: "Live",
+    problem: "Users need a simple place to organize tasks and daily activities.",
+    solution: "A responsive task-management web app for creating, updating and organizing to-dos.",
+    techStack: ["HTML", "CSS", "JavaScript", "Netlify"],
+    liveUrl: "https://taskmate-me.netlify.app/",
+  },
+  {
+    id: 13,
+    num: "13",
+    title: "Kanzul Irfan Digital Quran",
+    status: "Live",
+    problem: "Islamic texts and translations should be accessible in a portable, user-friendly format.",
+    solution: "A responsive digital Quran and Tafsir platform with straightforward multi-device navigation.",
+    techStack: ["HTML", "JavaScript", "Tailwind CSS", "CSS", "Netlify"],
+    liveUrl: "https://kanzul-irfan.netlify.app/",
   },
 ];
 
-const FILTERS = ["All", "Live", "Completed", "Planned"];
+const FILTERS = ["All", "Live", "Completed", "In Progress"];
 
 /* ─────────────────────────────────────────
    TYPES
@@ -415,7 +432,8 @@ const CSS = `
   }
   .pj-card.live::before      { background: linear-gradient(90deg, var(--live-color) 0%, transparent 70%); }
   .pj-card.completed::before { background: linear-gradient(90deg, var(--done-color) 0%, transparent 70%); }
-  .pj-card.planned::before   { background: linear-gradient(90deg, var(--plan-color) 0%, transparent 70%); }
+  .pj-card.planned::before,
+  .pj-card.in-progress::before { background: linear-gradient(90deg, var(--plan-color) 0%, transparent 70%); }
 
   .pj-card:hover {
     border-color: var(--border-hover);
@@ -466,7 +484,8 @@ const CSS = `
   }
   .pj-status.live      { color:var(--live-color); border-color:rgba(52,211,153,.28); background:rgba(52,211,153,.07); }
   .pj-status.completed { color:var(--done-color); border-color:rgba(96,165,250,.28); background:rgba(96,165,250,.07); }
-  .pj-status.planned   { color:var(--plan-color); border-color:rgba(167,139,250,.28); background:rgba(167,139,250,.07); }
+  .pj-status.planned,
+  .pj-status.in-progress { color:var(--plan-color); border-color:rgba(167,139,250,.28); background:rgba(167,139,250,.07); }
 
   .pj-live-dot {
     display: inline-block;
@@ -576,6 +595,9 @@ const CSS = `
   @media (max-width: 768px) {
     .pj-wrap { padding: 3.5rem 1.25rem 5rem; }
     .pj-title { font-size: clamp(2.8rem, 12vw, 5rem); }
+    .pj-header { margin-bottom: 3rem; }
+    .pj-desc { margin-bottom: 2rem; }
+    .pj-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     .pj-stats { flex-direction: column; border-radius: 12px; }
     .pj-stat + .pj-stat { border-left: none; border-top: 1px solid var(--border); }
     .pj-stat { padding: 0.9rem 2rem; flex-direction: row; justify-content: space-between; align-items: center; }
@@ -585,6 +607,10 @@ const CSS = `
     .pj-title { font-size: 2.6rem; }
     .pj-grid  { grid-template-columns: 1fr; }
     .pj-desc  { font-size: 14px; }
+    .pj-wrap { padding-inline: 1rem; }
+    .pj-card-inner { padding: 1.35rem; }
+    .pj-filters { gap: 6px; }
+    .pj-filter-btn { padding: 7px 13px; font-size: 11px; }
   }
 `;
 
@@ -602,7 +628,7 @@ function ProjectCard({ project, index }: { project: Project; index: number }) {
     el.style.setProperty("--my", `${e.clientY - r.top}px`);
   };
 
-  const sc = project.status.toLowerCase();
+  const sc = project.status.toLowerCase().replace(/\s+/g, "-");
 
   return (
     <div
@@ -650,7 +676,7 @@ function ProjectCard({ project, index }: { project: Project; index: number }) {
               className="pj-link primary"
             >
               <ExternalLink size={12} />
-              {project.status === "Planned" ? "Preview" : "Live Demo"}
+              {project.status === "Live" ? "Live Demo" : "Preview"}
             </a>
           ) : (
             <span className="pj-link primary">Listed in CV</span>
@@ -693,6 +719,7 @@ export function Projects() {
       : projects.filter((p) => p.status === activeFilter);
 
   const liveCount = projects.filter((p) => p.status === "Live").length;
+  const technologyCount = new Set(projects.flatMap((p) => p.techStack)).size;
 
   return (
     <>
@@ -721,16 +748,16 @@ export function Projects() {
             </h1>
 
             <p className="pj-desc">
-              A curated set of web development and cybersecurity projects —
-              from interactive Islamic platforms to encryption tools — crafted
-              with a focus on clarity, security, and real-world usefulness.
+              A curated set of machine learning, AI, cybersecurity and full-stack web projects,
+              including live university and institutional platforms developed with a focus on
+              responsiveness, accessibility and real-world usefulness.
             </p>
 
             <div className="pj-stats">
               {[
                 { num: String(projects.length), label: "Projects" },
                 { num: String(liveCount),        label: "Live" },
-                { num: "8+",                     label: "Technologies" },
+                { num: String(technologyCount),  label: "Technologies" },
               ].map(({ num, label }) => (
                 <div key={label} className="pj-stat">
                   <span className="pj-stat-num">{num}</span>

@@ -117,7 +117,7 @@ export function Navbar() {
             <button onClick={toggleDarkMode} className="p-2 text-gray-500 hover:text-black dark:hover:text-white">
               {isDarkMode ? <Sun size={20} /> : <Moon size={20} />}
             </button>
-            <a href="/Assets/Zaheer's CV.pdf" className="px-5 py-2 bg-black dark:bg-white text-white dark:text-black text-[12px] font-bold rounded-lg hover:opacity-80 transition-all">
+            <a href="/Assets/Zaheer Ahmed CV.pdf" download className="px-5 py-2 bg-black dark:bg-white text-white dark:text-black text-[12px] font-bold rounded-lg hover:opacity-80 transition-all">
               RESUME
             </a>
           </div>
@@ -173,7 +173,7 @@ export function Navbar() {
               </NavLink>
             ))}
             <div className="pt-6 pb-20">
-              <a href="/Assets/Zaheer's CV.pdf" className="flex items-center justify-center gap-3 w-full py-5 bg-black dark:bg-white text-white dark:text-black font-bold text-lg rounded-xl shadow-lg">
+              <a href="/Assets/Zaheer Ahmed CV.pdf" download className="flex items-center justify-center gap-3 w-full py-5 bg-black dark:bg-white text-white dark:text-black font-bold text-lg rounded-xl shadow-lg">
                 <FileText size={20} />
                 Download CV
               </a>

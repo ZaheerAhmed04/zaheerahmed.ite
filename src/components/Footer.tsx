@@ -21,7 +21,7 @@ export function Footer() {
           <div className="lg:col-span-2">
             <h3 className="text-xl font-semibold mb-4">Zaheer Ahmed</h3>
             <p className="text-gray-400 mb-4 max-w-md">
-              Web Developer & Cybersecurity Enthusiast focused on building secure, scalable, and maintainable web systems. Passionate about application security and continuous learning.
+              AI / GenAI &amp; LLM enthusiast and full-stack developer building agentic systems, automation workflows and responsive web applications.
             </p>
             <div className="flex items-center gap-4">
               <a
@@ -115,7 +115,7 @@ export function Footer() {
               © 2026 Zaheer Ahmed. All rights reserved.
             </p>
             <div className="flex items-center gap-6 text-sm">
-              <a href="/Assets/Zaheer's CV.pdf" className="text-gray-400 hover:text-white transition-colors">
+              <a href="/Assets/Zaheer Ahmed CV.pdf" download className="text-gray-400 hover:text-white transition-colors">
                 Download Resume
               </a>
               <span className="text-gray-600">•</span>

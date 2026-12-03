@@ -1,170 +1,32 @@
-import { BookOpen, Target, Code, Shield } from 'lucide-react';
+import { Bot, BrainCircuit, Code, Workflow } from 'lucide-react';
 
 export function Learning() {
   const currentFocus = [
-    {
-      id: 1,
-      icon: Shield,
-      title: 'Advanced Cybersecurity Concepts',
-      description: 'Deepening knowledge in advanced penetration testing, malware analysis, and security architecture design.',
-      progress: 'Ongoing',
-    },
-    {
-      id: 2,
-      icon: Code,
-      title: 'Secure Coding Practices',
-      description: 'Mastering security-first development approaches, including input validation, encryption, and secure session management.',
-      progress: 'Ongoing',
-    },
-    {
-      id: 3,
-      icon: BookOpen,
-      title: 'Ethical Hacking & Penetration Testing',
-      description: 'Practicing ethical hacking methodologies through labs and capture-the-flag challenges to identify vulnerabilities.',
-      progress: 'Ongoing',
-    },
-    {
-      id: 4,
-      icon: Target,
-      title: 'Network Security & Protocols',
-      description: 'Understanding TCP/IP security, VPNs, firewalls, and network monitoring tools for infrastructure protection.',
-      progress: 'Ongoing',
-    },
-  ];
-
-  const currentProjects = [
-    {
-      id: 1,
-      title: 'Personal Security Lab Environment',
-      description: 'Building a virtualized lab for practicing penetration testing and security assessments in a controlled environment.',
-    },
-    {
-      id: 2,
-      title: 'OWASP Compliance Checker',
-      description: 'Developing an automated tool to scan web applications for OWASP Top 10 vulnerabilities.',
-    },
-    {
-      id: 3,
-      title: 'Security Blog Platform',
-      description: 'Creating a blog to document learning journey, write about security concepts, and share practical tutorials.',
-    },
-  ];
-
-  const upcomingCertifications = [
-    {
-      id: 1,
-      name: 'Certified Ethical Hacker (CEH)',
-      target: 'Q2 2026',
-    },
-    {
-      id: 2,
-      name: 'CompTIA Security+',
-      target: 'Q3 2026',
-    },
-    {
-      id: 3,
-      name: 'AWS Certified Security - Specialty',
-      target: 'Q4 2026',
-    },
+    { icon: Bot, title: 'AI Agent Systems', description: 'Building agents and multi-step workflows with LangChain, CrewAI and structured tool integrations.' },
+    { icon: Workflow, title: 'Workflow Automation', description: 'Creating n8n automations and connecting bots, voice assistants and third-party APIs.' },
+    { icon: BrainCircuit, title: 'LLM Application Development', description: 'Practising prompt engineering, retrieval patterns, model pipelines and Hugging Face applications.' },
+    { icon: Code, title: 'Full-Stack Engineering', description: 'Strengthening React.js, Node.js, Express.js, REST APIs and SQL application development.' },
   ];
 
   return (
-    <div className="py-16 bg-white">
-      <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="mb-12">
-          <h1 className="text-3xl sm:text-4xl font-bold text-gray-900 mb-4">Current Learning & Work</h1>
-          <p className="text-base sm:text-lg text-gray-600 max-w-3xl">
-            Continuous learning and hands-on practice are essential in cybersecurity and web development. 
-            Here's what I'm currently focused on and working toward.
-          </p>
+    <div className="bg-white py-16 sm:py-20">
+      <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+        <div className="mb-12 max-w-3xl">
+          <p className="mb-3 text-sm font-bold uppercase tracking-widest text-blue-600">Current Direction</p>
+          <h1 className="mb-4 text-4xl font-bold text-gray-900">Learning &amp; Work</h1>
+          <p className="text-lg text-gray-600">My current focus is applying AI and full-stack engineering to practical, real-world products.</p>
         </div>
-
-        {/* Current Focus Areas */}
-        <section className="mb-12">
-          <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-6">Learning Focus Areas</h2>
-          <div className="grid md:grid-cols-2 gap-6">
-            {currentFocus.map((item) => {
-              const Icon = item.icon;
-              return (
-                <div
-                  key={item.id}
-                  className="bg-gray-50 border border-gray-200 rounded-lg p-6 hover:shadow-md transition-shadow"
-                >
-                  <div className="flex items-start gap-4">
-                    <div className="flex-shrink-0 w-10 h-10 bg-blue-50 rounded-lg flex items-center justify-center">
-                      <Icon className="w-5 h-5 text-blue-600" />
-                    </div>
-                    <div className="flex-grow">
-                      <h3 className="text-lg font-semibold text-gray-900 mb-2">{item.title}</h3>
-                      <p className="text-sm text-gray-600 mb-3">{item.description}</p>
-                      <span className="inline-block px-3 py-1 bg-blue-100 text-blue-800 text-xs rounded border border-blue-200">
-                        {item.progress}
-                      </span>
-                    </div>
-                  </div>
-                </div>
-              );
-            })}
-          </div>
-        </section>
-
-        {/* Current Projects */}
-        <section className="mb-12">
-          <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-6">Active Personal Projects</h2>
-          <div className="space-y-4">
-            {currentProjects.map((project) => (
-              <div
-                key={project.id}
-                className="bg-white border border-gray-200 rounded-lg p-5 hover:border-blue-300 transition-colors"
-              >
-                <h3 className="text-lg font-semibold text-gray-900 mb-2">{project.title}</h3>
-                <p className="text-sm text-gray-600">{project.description}</p>
-              </div>
-            ))}
-          </div>
-        </section>
-
-        {/* Upcoming Certifications */}
-        <section className="mb-12">
-          <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-6">Certification Roadmap</h2>
-          <div className="bg-gray-50 border border-gray-200 rounded-lg p-6">
-            <p className="text-base text-gray-700 mb-6">
-              Preparing for industry-recognized certifications to validate my skills and knowledge in cybersecurity.
-            </p>
-            <div className="space-y-4">
-              {upcomingCertifications.map((cert) => (
-                <div
-                  key={cert.id}
-                  className="flex items-center justify-between bg-white p-4 rounded border border-gray-200"
-                >
-                  <div>
-                    <p className="text-base font-medium text-gray-900">{cert.name}</p>
-                    <p className="text-sm text-gray-600">Target: {cert.target}</p>
-                  </div>
-                  <span className="text-gray-500 text-sm bg-gray-100 px-3 py-1 rounded">
-                    Planned
-                  </span>
-                </div>
-              ))}
-            </div>
-          </div>
-        </section>
-
-        {/* Learning Philosophy */}
-        <section>
-          <div className="bg-blue-50 border border-blue-200 rounded-lg p-6">
-            <h3 className="text-xl font-semibold text-gray-900 mb-3">Learning Philosophy</h3>
-            <p className="text-base text-gray-700 mb-3">
-              I believe that cybersecurity and web development require continuous learning due to the rapidly 
-              evolving threat landscape and technology stack. My approach combines:
-            </p>
-            <ul className="space-y-2 text-base text-gray-700">
-              <li>• <span className="font-medium">Hands-on Practice:</span> Building real projects and participating in security challenges</li>
-              <li>• <span className="font-medium">Formal Education:</span> Pursuing certifications and structured courses</li>
-              <li>• <span className="font-medium">Community Engagement:</span> Following security researchers and contributing to discussions</li>
-              <li>• <span className="font-medium">Documentation:</span> Writing about what I learn to reinforce understanding</li>
-            </ul>
-          </div>
+        <div className="grid gap-6 md:grid-cols-2">
+          {currentFocus.map((item) => { const Icon = item.icon; return (
+            <article key={item.title} className="flex gap-5 rounded-xl border border-gray-200 p-6">
+              <div className="flex h-11 w-11 flex-shrink-0 items-center justify-center rounded-lg bg-blue-50"><Icon className="h-5 w-5 text-blue-600" /></div>
+              <div><h2 className="mb-2 text-lg font-bold text-gray-900">{item.title}</h2><p className="text-sm leading-relaxed text-gray-600">{item.description}</p></div>
+            </article>
+          ); })}
+        </div>
+        <section className="mt-12 rounded-2xl bg-gray-900 p-8 text-white sm:p-10">
+          <h2 className="mb-3 text-2xl font-bold">Learning philosophy</h2>
+          <p className="max-w-3xl leading-relaxed text-gray-300">I combine structured technical courses with hands-on project work, API integration, debugging and documentation. My goal is to turn emerging AI capabilities into dependable applications and useful workflows.</p>
         </section>
       </div>
     </div>
